@@ -1,0 +1,24 @@
+# Virtual environment
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Test cache
+.pytest_cache/
+
+# IDE
+.vscode/
+
+# Generated output
+output/
+
+# Temporary files
+*.log
+.DS_Store
+Thumbs.db
+
+data/product_result.xlsx
